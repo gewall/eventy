@@ -1,4 +1,4 @@
-markdown_content = """# Event Management System (EMS)
+# Eventy
 
 A comprehensive, high-performance Event Management System built using **Laravel 13**, **React**, **Inertia.js**, and **Shadcn UI**. This application handles full event lifecycles, real-time ticket actions, automated email notifications via queues, and multi-channel attendance verification (QR Code for offline attendees and Passcode for online participants).
 
@@ -20,8 +20,6 @@ A comprehensive, high-performance Event Management System built using **Laravel 
 - **Laravel Queues:** Offloads heavy operations (such as PDF ticket generation and bulk emailing) to background workers using Redis/Database drivers.
 - **Automated Emails:**
     - Registration confirmations containing ticket details.
-    - Periodic event reminders.
-    - Post-event feedback surveys.
 
 ---
 
@@ -46,12 +44,3 @@ Before setting up, ensure you have the following installed:
 - Redis (Optional, but recommended for Queues)
 
 ---
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone [https://github.com/yourusername/laravel-react-ems.git](https://github.com/yourusername/laravel-react-ems.git)
-cd laravel-react-ems
-```
